@@ -1,0 +1,75 @@
+{
+  "id": "minimal",
+  "templateId": "minimal",
+  "name": "Minimal",
+  "description": "A simple, distraction-free resume template focused on readability and ATS compatibility.",
+  "category": "minimal",
+  "industry": "Software",
+  "isPremium": false,
+  "isActive": true,
+  "sortOrder": 3,
+
+  "preview": "/resume-templates/minimal/preview.svg",
+  "previewImage": "/resume-templates/minimal/preview.svg",
+  "thumbnail": "/resume-templates/minimal/preview.svg",
+  "configPath": "/resume-templates/minimal/template.json",
+
+  "atsScore": 95,
+  "rating": 4.7,
+  "usageCount": 0,
+  "atsFriendly": true,
+  "photoEnabled": false,
+  "accentBar": false,
+  "skillBadges": false,
+  "compactMode": true,
+
+  "colors": {
+    "primary": "#111827",
+    "secondary": "#374151",
+    "accent": "#6b7280",
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#111827",
+    "muted": "#6b7280",
+    "border": "#e5e7eb"
+  },
+
+  "font": {
+    "heading": "Inter",
+    "body": "Inter"
+  },
+
+  "fonts": {
+    "heading": "Inter",
+    "body": "Inter"
+  },
+
+  "layout": {
+    "type": "single-column",
+    "spacing": "compact",
+    "headerAlignment": "left",
+    "sectionStyle": "minimal",
+    "showIcons": false,
+    "showDividers": false
+  },
+
+  "sections": [
+    "personalInfo",
+    "summary",
+    "skills",
+    "experience",
+    "education",
+    "projects",
+    "certifications"
+  ],
+
+  "metadata": {
+    "recommendedFor": [
+      "Entry Level Resume",
+      "Internship Resume",
+      "Academic Resume",
+      "Simple Job Application Resume"
+    ],
+    "difficulty": "beginner"
+  }
+}

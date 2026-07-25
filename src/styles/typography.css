@@ -1,0 +1,363 @@
+/* ==========================
+   BASE SYSTEM OPTIMIZATION
+========================== */
+
+html {
+  font-size: 16px;
+}
+
+body {
+  /* Unleashes premium subpixel antialiasing and micro-kerning adjustments for Inter */
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "kern" 1, "calt" 1, "liga" 1, "cv11" 1, "ss01" 1;
+}
+
+
+  /* ==========================
+     APP GLOBAL HEADINGS
+  ========================== */
+@layer utilities {
+
+  .heading-1 {
+    @apply text-4xl font-extrabold tracking-tight md:text-5xl text-balance text-slate-900 dark:text-slate-50;
+  }
+
+  .heading-2 {
+    @apply text-3xl font-bold tracking-tight md:text-4xl text-balance text-slate-900 dark:text-slate-50;
+  }
+
+  .heading-3 {
+    @apply text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-50;
+  }
+
+  .heading-4 {
+    @apply text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-50;
+  }
+
+  .heading-5 {
+    @apply text-lg font-semibold text-slate-800 dark:text-slate-200;
+  }
+
+  .heading-6 {
+    @apply text-base font-semibold text-slate-800 dark:text-slate-200;
+  }
+
+  /* ==========================
+     BODY & PARAGRAPH COMPOSITION
+  ========================== */
+
+  .text-body {
+    @apply text-base leading-7 text-foreground/90;
+  }
+
+  .text-body-sm {
+    @apply text-sm leading-6 text-foreground/95;
+  }
+
+  .text-muted {
+    @apply text-muted-foreground/90;
+  }
+
+  .text-caption {
+    @apply text-xs leading-5 text-muted-foreground/80 font-medium;
+  }
+
+  .text-label {
+    @apply text-sm font-semibold tracking-wide text-foreground;
+  }
+
+  /* ==========================
+     INTERACTIVE LINKS
+  ========================== */
+
+  .text-link {
+    @apply font-semibold text-primary underline-offset-4 transition-all hover:underline hover:text-secondary;
+  }
+
+  .link-muted {
+    @apply text-muted-foreground/70 transition-colors duration-200 hover:text-foreground;
+  }
+
+  /* ==========================
+     PAGE WRAPPER TYPOGRAPHY
+  ========================== */
+
+  .page-title {
+    @apply text-3xl font-extrabold tracking-tight text-slate-900 dark:text-slate-50 text-balance;
+  }
+
+  .page-description {
+    @apply mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground md:text-base;
+  }
+
+  .section-title {
+    @apply text-xl font-bold tracking-tight text-slate-900 dark:text-slate-100;
+  }
+
+  .section-description {
+    @apply mt-1 text-sm text-muted-foreground/80;
+  }
+
+  /* ==========================
+     DASHBOARD INFOGRAPHICS
+  ========================== */
+
+  .stat-label {
+    @apply text-xs font-bold uppercase tracking-wider text-muted-foreground/80;
+  }
+
+  .stat-value {
+    @apply text-3xl font-black tracking-tight text-slate-900 dark:text-white md:text-4xl;
+  }
+
+  .stat-helper {
+    @apply text-xs font-medium text-muted-foreground/70 mt-1 block;
+  }
+
+  .card-title {
+    @apply text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100;
+  }
+
+  .card-description {
+    @apply text-sm text-muted-foreground/80 leading-normal;
+  }
+
+  /* ==========================
+     FORM CONTROLS & FIELDS
+  ========================== */
+
+  .form-title {
+    @apply text-2xl font-extrabold tracking-tight text-slate-900 dark:text-slate-50;
+  }
+
+  .form-description {
+    @apply text-sm text-muted-foreground/80 mb-4 block;
+  }
+
+  .input-label {
+    @apply text-xs font-bold uppercase tracking-wider text-muted-foreground mb-1.5 block;
+  }
+
+  .input-helper {
+    @apply text-xs text-muted-foreground/70 mt-1.5 block;
+  }
+
+  .input-error {
+    @apply text-xs font-semibold text-destructive mt-1.5 flex items-center gap-1;
+  }
+
+  /* ==========================
+     DATA TABLE GRID PANELS
+  ========================== */
+
+  .table-title {
+    @apply text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100;
+  }
+
+  .table-description {
+    @apply text-sm text-muted-foreground/80;
+  }
+
+  .table-heading {
+    @apply text-xs font-bold uppercase tracking-wider text-muted-foreground/90 py-3 px-4;
+  }
+
+  .table-cell-primary {
+    @apply text-sm font-semibold text-slate-900 dark:text-slate-100;
+  }
+
+  .table-cell-muted {
+    @apply text-sm text-muted-foreground/90;
+  }
+
+  /* ==========================
+     ADMIN METRIC ARCHITECTURE
+  ========================== */
+
+  .admin-page-title {
+    @apply text-3xl font-black tracking-tight text-slate-900 dark:text-white;
+  }
+
+  .admin-page-subtitle {
+    @apply mt-1.5 text-sm font-medium text-muted-foreground/80;
+  }
+
+  .admin-stat-value {
+    @apply text-3xl font-extrabold tracking-tight text-primary dark:text-primary-foreground;
+  }
+
+  .admin-stat-label {
+    @apply text-xs font-bold uppercase tracking-wider text-muted-foreground/80;
+  }
+
+  /* ==========================
+     RESUME FIELD CONTROLS
+  ========================== */
+
+  .resume-form-title {
+    @apply text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100;
+  }
+
+  .resume-form-description {
+    @apply text-sm text-muted-foreground/80;
+  }
+
+  .resume-section-title {
+    /* ✅ FIXED: Changed invalid 'letter-spacing[0.05em]' to Tailwind standard utility */
+    @apply text-base font-bold text-slate-900 dark:text-slate-100 uppercase tracking-wider;
+  }
+
+  .resume-section-subtitle {
+    @apply text-xs font-medium text-muted-foreground/70;
+  }
+}
+
+/* ==========================
+   CRITICAL RESUME OUTPUT CANVAS (A4 RENDERING SAFE)
+   Note: Keeping native raw CSS definitions intact for high-accuracy standard printing bindings
+========================== */
+
+.resume-preview {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  -webkit-font-smoothing: subpixel-antialiased;
+}
+
+.resume-preview h1 {
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.resume-preview h2 {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  padding-bottom: 4px;
+}
+
+.resume-preview h3 {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.resume-preview p {
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: #1e293b; /* Enforces strict contrast validation during data parses */
+}
+
+.resume-preview li {
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: #1e293b;
+}
+
+.resume-preview .resume-name {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.resume-preview .resume-title {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #334155;
+}
+
+.resume-preview .resume-contact {
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: #475569;
+}
+
+.resume-preview .resume-section-heading {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.resume-preview .resume-item-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.resume-preview .resume-item-meta {
+  font-size: 11px;
+  color: #475569;
+  font-weight: 500;
+}
+
+/* ==========================
+   PROSE CONTENT DECORATORS
+========================== */
+
+@layer utilities {
+  .prose-custom {
+    @apply max-w-none text-foreground/90;
+  }
+
+  .prose-custom h1 {
+    @apply mb-4 text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white;
+  }
+
+  .prose-custom h2 {
+    @apply mb-3 mt-10 text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100;
+  }
+
+  .prose-custom h3 {
+    @apply mb-2 mt-6 text-xl font-semibold tracking-tight text-slate-800 dark:text-slate-200;
+  }
+
+  .prose-custom p {
+    @apply mb-4 leading-7 text-muted-foreground/90;
+  }
+
+  .prose-custom ul {
+    @apply mb-5 list-disc space-y-2 pl-6 text-muted-foreground/90;
+  }
+
+  .prose-custom ol {
+    @apply mb-5 list-decimal space-y-2 pl-6 text-muted-foreground/90;
+  }
+
+  .prose-custom code {
+    @apply rounded bg-muted/80 border border-border px-1.5 py-0.5 text-xs font-mono font-bold text-primary dark:text-primary-foreground;
+  }
+
+  .prose-custom blockquote {
+    @apply border-l-4 border-primary pl-4 italic text-muted-foreground bg-muted/30 py-2 pr-2 rounded-r-md;
+  }
+
+  /* ==========================
+     RESPONSIVE COMPRESSION ENGINES
+  ========================== */
+
+  @media (max-width: 640px) {
+    .heading-1 {
+      @apply text-3xl tracking-tight;
+    }
+
+    .heading-2 {
+      @apply text-2xl tracking-tight;
+    }
+
+    .page-title {
+      @apply text-2xl tracking-tight;
+    }
+
+    .stat-value {
+      @apply text-2xl;
+    }
+  }
+}

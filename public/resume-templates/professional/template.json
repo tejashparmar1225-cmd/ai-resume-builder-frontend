@@ -1,0 +1,76 @@
+{
+  "id": "professional",
+  "templateId": "professional",
+  "name": "Professional",
+  "description": "A polished corporate resume template suitable for business, finance, consulting, and management roles.",
+  "category": "professional",
+  "industry": "Finance",
+  "isPremium": false,
+  "isActive": true,
+  "sortOrder": 2,
+
+  "preview": "/resume-templates/professional/preview.svg",
+  "previewImage": "/resume-templates/professional/preview.svg",
+  "thumbnail": "/resume-templates/professional/preview.svg",
+  "configPath": "/resume-templates/professional/template.json",
+
+  "atsScore": 90,
+  "rating": 4.8,
+  "usageCount": 0,
+  "atsFriendly": true,
+  "photoEnabled": false,
+  "accentBar": false,
+  "skillBadges": false,
+  "compactMode": false,
+
+  "colors": {
+    "primary": "#1f2937",
+    "secondary": "#4b5563",
+    "accent": "#2563eb",
+    "background": "#ffffff",
+    "surface": "#f9fafb",
+    "text": "#111827",
+    "muted": "#6b7280",
+    "border": "#e5e7eb"
+  },
+
+  "font": {
+    "heading": "Merriweather",
+    "body": "Inter"
+  },
+
+  "fonts": {
+    "heading": "Merriweather",
+    "body": "Inter"
+  },
+
+  "layout": {
+    "type": "single-column",
+    "spacing": "standard",
+    "headerAlignment": "center",
+    "sectionStyle": "classic",
+    "showIcons": false,
+    "showDividers": true
+  },
+
+  "sections": [
+    "personalInfo",
+    "summary",
+    "experience",
+    "skills",
+    "education",
+    "projects",
+    "certifications"
+  ],
+
+  "metadata": {
+    "recommendedFor": [
+      "Business Analyst",
+      "Project Manager",
+      "Finance Analyst",
+      "Consultant",
+      "Operations Manager"
+    ],
+    "difficulty": "beginner"
+  }
+}

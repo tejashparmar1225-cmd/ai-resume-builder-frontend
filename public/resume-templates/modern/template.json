@@ -1,0 +1,76 @@
+{
+  "id": "modern",
+  "templateId": "modern",
+  "name": "Modern",
+  "description": "A clean modern resume template with strong visual hierarchy for tech, product, and fresh graduate profiles.",
+  "category": "modern",
+  "industry": "Software",
+  "isPremium": false,
+  "isActive": true,
+  "sortOrder": 1,
+
+  "preview": "/resume-templates/modern/preview.svg",
+  "previewImage": "/resume-templates/modern/preview.svg",
+  "thumbnail": "/resume-templates/modern/preview.svg",
+  "configPath": "/resume-templates/modern/template.json",
+
+  "atsScore": 92,
+  "rating": 4.8,
+  "usageCount": 0,
+  "atsFriendly": true,
+  "photoEnabled": false,
+  "accentBar": true,
+  "skillBadges": true,
+  "compactMode": false,
+
+  "colors": {
+    "primary": "#2563eb",
+    "secondary": "#64748b",
+    "accent": "#0f172a",
+    "background": "#ffffff",
+    "surface": "#eff6ff",
+    "text": "#111827",
+    "muted": "#6b7280",
+    "border": "#dbeafe"
+  },
+
+  "font": {
+    "heading": "Inter",
+    "body": "Inter"
+  },
+
+  "fonts": {
+    "heading": "Inter",
+    "body": "Inter"
+  },
+
+  "layout": {
+    "type": "single-column",
+    "spacing": "comfortable",
+    "headerAlignment": "left",
+    "sectionStyle": "bordered",
+    "showIcons": true,
+    "showDividers": true
+  },
+
+  "sections": [
+    "personalInfo",
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+
+  "metadata": {
+    "recommendedFor": [
+      "Frontend Developer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "UI/UX Designer",
+      "Product Manager"
+    ],
+    "difficulty": "beginner"
+  }
+}

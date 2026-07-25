@@ -1,0 +1,83 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="96" height="96" rx="24" fill="#F5F3FF"/>
+
+  <circle
+    cx="48"
+    cy="48"
+    r="26"
+    fill="#FFFFFF"
+    stroke="#7C3AED"
+    stroke-width="4"
+  />
+
+  <path
+    d="M48 22V14"
+    stroke="#7C3AED"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M48 82V74"
+    stroke="#7C3AED"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M22 48H14"
+    stroke="#7C3AED"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M82 48H74"
+    stroke="#7C3AED"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <circle cx="38" cy="44" r="4" fill="#7C3AED"/>
+  <circle cx="58" cy="44" r="4" fill="#7C3AED"/>
+
+  <path
+    d="M38 58C42 62 54 62 58 58"
+    stroke="#7C3AED"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M34 32L30 26"
+    stroke="#10B981"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M62 32L66 26"
+    stroke="#10B981"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M32 70L26 76"
+    stroke="#10B981"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M64 70L70 76"
+    stroke="#10B981"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <circle cx="48" cy="14" r="4" fill="#10B981"/>
+  <circle cx="48" cy="82" r="4" fill="#10B981"/>
+  <circle cx="14" cy="48" r="4" fill="#10B981"/>
+  <circle cx="82" cy="48" r="4" fill="#10B981"/>
+</svg>

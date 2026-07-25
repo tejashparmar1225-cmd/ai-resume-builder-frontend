@@ -1,0 +1,62 @@
+<svg width="180" height="48" viewBox="0 0 180 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="48" height="48" rx="14" fill="#2563EB"/>
+
+  <path
+    d="M15 13.5C15 11.567 16.567 10 18.5 10H30.5C32.433 10 34 11.567 34 13.5V34.5C34 36.433 32.433 38 30.5 38H18.5C16.567 38 15 36.433 15 34.5V13.5Z"
+    fill="white"
+  />
+
+  <path
+    d="M20 17H29"
+    stroke="#2563EB"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M20 22H29"
+    stroke="#2563EB"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M20 27H26"
+    stroke="#2563EB"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+
+  <circle cx="32" cy="34" r="7" fill="#10B981"/>
+
+  <path
+    d="M29 34L31.2 36.2L35.5 31.8"
+    stroke="white"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <text
+    x="60"
+    y="21"
+    fill="#111827"
+    font-family="Inter, Arial, sans-serif"
+    font-size="18"
+    font-weight="800"
+    letter-spacing="-0.5"
+  >
+    ResumeAI
+  </text>
+
+  <text
+    x="60"
+    y="36"
+    fill="#6B7280"
+    font-family="Inter, Arial, sans-serif"
+    font-size="10"
+    font-weight="500"
+  >
+    AI Resume Builder
+  </text>
+</svg>

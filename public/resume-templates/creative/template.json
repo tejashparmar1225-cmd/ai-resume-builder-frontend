@@ -1,0 +1,76 @@
+{
+  "id": "creative",
+  "templateId": "creative",
+  "name": "Creative",
+  "description": "A visually rich resume template for creative professionals while keeping the content organized and readable.",
+  "category": "creative",
+  "industry": "Design",
+  "isPremium": true,
+  "isActive": true,
+  "sortOrder": 4,
+
+  "preview": "/resume-templates/creative/preview.svg",
+  "previewImage": "/resume-templates/creative/preview.svg",
+  "thumbnail": "/resume-templates/creative/preview.svg",
+  "configPath": "/resume-templates/creative/template.json",
+
+  "atsScore": 88,
+  "rating": 4.9,
+  "usageCount": 0,
+  "atsFriendly": true,
+  "photoEnabled": true,
+  "accentBar": true,
+  "skillBadges": true,
+  "compactMode": false,
+
+  "colors": {
+    "primary": "#7c3aed",
+    "secondary": "#f5f3ff",
+    "accent": "#f59e0b",
+    "background": "#ffffff",
+    "surface": "#f5f3ff",
+    "text": "#111827",
+    "muted": "#6b7280",
+    "border": "#ddd6fe"
+  },
+
+  "font": {
+    "heading": "Poppins",
+    "body": "Inter"
+  },
+
+  "fonts": {
+    "heading": "Poppins",
+    "body": "Inter"
+  },
+
+  "layout": {
+    "type": "two-column",
+    "spacing": "comfortable",
+    "headerAlignment": "left",
+    "sectionStyle": "accented",
+    "showIcons": true,
+    "showDividers": true
+  },
+
+  "sections": [
+    "personalInfo",
+    "summary",
+    "skills",
+    "projects",
+    "experience",
+    "education",
+    "certifications"
+  ],
+
+  "metadata": {
+    "recommendedFor": [
+      "Designer",
+      "Content Creator",
+      "Marketing Specialist",
+      "Video Editor",
+      "Brand Strategist"
+    ],
+    "difficulty": "intermediate"
+  }
+}

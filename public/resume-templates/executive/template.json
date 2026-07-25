@@ -1,0 +1,76 @@
+{
+  "id": "executive",
+  "templateId": "executive",
+  "name": "Executive",
+  "description": "A premium leadership-focused resume template for senior professionals, managers, founders, and executives.",
+  "category": "executive",
+  "industry": "Business",
+  "isPremium": true,
+  "isActive": true,
+  "sortOrder": 5,
+
+  "preview": "/resume-templates/executive/preview.svg",
+  "previewImage": "/resume-templates/executive/preview.svg",
+  "thumbnail": "/resume-templates/executive/preview.svg",
+  "configPath": "/resume-templates/executive/template.json",
+
+  "atsScore": 89,
+  "rating": 4.9,
+  "usageCount": 0,
+  "atsFriendly": true,
+  "photoEnabled": false,
+  "accentBar": false,
+  "skillBadges": false,
+  "compactMode": false,
+
+  "colors": {
+    "primary": "#111827",
+    "secondary": "#374151",
+    "accent": "#b45309",
+    "background": "#ffffff",
+    "surface": "#fffbeb",
+    "text": "#111827",
+    "muted": "#6b7280",
+    "border": "#fde68a"
+  },
+
+  "font": {
+    "heading": "Merriweather",
+    "body": "Inter"
+  },
+
+  "fonts": {
+    "heading": "Merriweather",
+    "body": "Inter"
+  },
+
+  "layout": {
+    "type": "single-column",
+    "spacing": "comfortable",
+    "headerAlignment": "center",
+    "sectionStyle": "executive",
+    "showIcons": false,
+    "showDividers": true
+  },
+
+  "sections": [
+    "personalInfo",
+    "summary",
+    "experience",
+    "skills",
+    "education",
+    "projects",
+    "certifications"
+  ],
+
+  "metadata": {
+    "recommendedFor": [
+      "Engineering Manager",
+      "Product Leader",
+      "Founder",
+      "Director",
+      "Senior Consultant"
+    ],
+    "difficulty": "advanced"
+  }
+}

@@ -1,0 +1,319 @@
+/* ==========================
+   SILKY LIGHT/DARK TRANSITIONS
+========================== */
+
+html {
+  transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+              color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body,
+.card,
+button,
+input,
+textarea,
+select {
+  transition: background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+              color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ==========================
+   COLOR SCHEME DIRECTIVES
+========================== */
+
+.light {
+  color-scheme: light;
+}
+
+.light body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+/* ==========================
+   PREMIUM DYNAMIC GRADIENTS
+========================== */
+
+.theme-gradient {
+  background:
+    radial-gradient(
+      circle at 0% 0%,
+      calc(hsl(var(--primary)) / 0.08),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 100% 100%,
+      calc(hsl(var(--secondary)) / 0.05),
+      transparent 45%
+    ),
+    hsl(var(--background));
+}
+
+.hero-gradient {
+  background:
+    linear-gradient(
+      140deg,
+      rgba(99, 102, 241, 0.08) 0%,
+      rgba(168, 85, 247, 0.03) 50%,
+      hsl(var(--background)) 100%
+    );
+}
+
+.dark .hero-gradient {
+  background:
+    linear-gradient(
+      140deg,
+      rgba(99, 102, 241, 0.04) 0%,
+      rgba(168, 85, 247, 0.01) 40%,
+      hsl(var(--background)) 100%
+    );
+}
+
+.dashboard-gradient {
+  background:
+    linear-gradient(
+      180deg,
+      hsl(var(--background)) 0%,
+      rgba(241, 245, 249, 0.6) 100
+    );
+}
+
+.dark .dashboard-gradient {
+  background:
+    linear-gradient(
+      180deg,
+      hsl(var(--background)) 0%,
+      rgba(15, 15, 22, 0.5) 100%
+    );
+}
+
+/* ==========================
+   MODERN ACCESSIBLE STATUS BADGES
+========================== */
+
+.status-success {
+  color: #10b981; /* High-end Emerald */
+  background-color: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.15);
+}
+
+.status-warning {
+  color: #f59e0b; /* High-viz Amber */
+  background-color: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.15);
+}
+
+.status-error {
+  color: #ef4444; /* Crisp Rose-Red */
+  background-color: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.15);
+}
+
+.status-info {
+  color: #3b82f6; /* Clean Tech Blue */
+  background-color: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.15);
+}
+
+/* ==========================
+   ATS SCORE WORKSPACE CARDS
+========================== */
+
+.ats-excellent {
+  color: #10b981;
+  background-color: rgba(16, 185, 129, 0.1);
+  font-weight: 600;
+}
+
+.ats-good {
+  color: #0d9488;
+  background-color: rgba(13, 148, 136, 0.1);
+  font-weight: 600;
+}
+
+.ats-average {
+  color: #d97706;
+  background-color: rgba(217, 119, 6, 0.1);
+  font-weight: 600;
+}
+
+.ats-poor {
+  color: #ea580c;
+  background-color: rgba(234, 88, 12, 0.1);
+  font-weight: 600;
+}
+
+/* ==========================
+   SUBSCRIPTION PLAN LAYERS
+========================== */
+
+.plan-free {
+  color: #64748b;
+  background-color: rgba(100, 116, 139, 0.08);
+  font-weight: 500;
+}
+
+.plan-pro {
+  color: #6366f1;
+  background-color: rgba(99, 102, 241, 0.1);
+  font-weight: 600;
+  border: 1px solid rgba(99, 102, 241, 0.15);
+}
+
+.plan-premium {
+  color: #a855f7;
+  background-color: rgba(168, 85, 247, 0.1);
+  font-weight: 600;
+  border: 1px solid rgba(168, 85, 247, 0.2);
+}
+
+.plan-enterprise {
+  color: #f43f5e;
+  background-color: rgba(244, 63, 94, 0.1);
+  font-weight: 600;
+  border: 1px solid rgba(244, 63, 94, 0.2);
+}
+
+/* ==========================
+   LUXURY SOFT TILES
+========================== */
+
+.soft-card {
+  background-color: hsl(var(--card));
+  color: hsl(var(--card-foreground));
+  border: 1px solid hsl(var(--border));
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.02), 
+              0 2px 8px -1px rgba(15, 23, 42, 0.02);
+}
+
+.dark .soft-card {
+  border: 1px solid hsl(var(--border));
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.3),
+              0 1px 3px rgba(255, 255, 255, 0.02) inset;
+}
+
+/* ==========================
+   FROSTED GLASS EFFECT ENGINE
+========================== */
+
+.glass-effect {
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(240, 240, 245, 0.6);
+}
+
+.dark .glass-effect {
+  background-color: rgba(10, 10, 15, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+/* ==========================
+   SUBTLE BORDER DIVISION
+========================== */
+
+.border-soft {
+  border-color: hsl(var(--border) / 0.6);
+}
+
+.border-primary-soft {
+  border-color: hsl(var(--primary) / 0.2);
+}
+
+/* ==========================
+   TYPOGRAPHY CONTRAST UTILITIES
+========================== */
+
+.text-soft {
+  @apply text-muted-foreground/90;
+}
+
+.text-primary-gradient {
+  background: linear-gradient(
+    135deg,
+    hsl(var(--primary)) 0%,
+    hsl(var(--secondary)) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ==========================
+   INTERACTIVE BUTTON RADIANTS
+========================== */
+
+.btn-glow {
+  box-shadow: 0 8px 24px -4px rgba(99, 102, 241, 0.3);
+}
+
+.btn-glow:hover {
+  box-shadow: 0 12px 32px -4px rgba(99, 102, 241, 0.45);
+  transform: translateY(-1px);
+}
+
+/* ==========================
+   PANEL LAYOUT CONTEXTS
+========================== */
+
+.admin-sidebar {
+  background-color: hsl(var(--card));
+  border-right: 1px solid hsl(var(--border));
+}
+
+.admin-header {
+  background-color: rgba(var(--background) / 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+/* ==========================
+   FALLBACK RESUME COMPONENT CONFIGS
+========================== */
+
+.template-modern {
+  --template-primary: #4f46e5;
+  --template-secondary: #f0f2ff;
+}
+
+.template-professional {
+  --template-primary: #0f172a;
+  --template-secondary: #f8fafc;
+}
+
+.template-minimal {
+  --template-primary: #334155;
+  --template-secondary: #ffffff;
+}
+
+.template-creative {
+  --template-primary: #9333ea;
+  --template-secondary: #faf5ff;
+}
+
+.template-executive {
+  --template-primary: #b45309;
+  --template-secondary: #fffbeb;
+}
+
+/* ==========================
+   DASHBOARD VISUAL TELEMETRY
+========================== */
+
+.chart-primary { color: hsl(var(--primary)); }
+.chart-success { color: #10b981; }
+.chart-warning { color: #f59e0b; }
+.chart-error   { color: #ef4444; }
+.chart-muted   { color: hsl(var(--muted-foreground)); }

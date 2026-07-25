@@ -1,0 +1,20 @@
+# public/robots.txt
+
+User-agent: *
+Allow: /
+
+# Block private app/dashboard routes
+Disallow: /dashboard/
+Disallow: /admin/
+Disallow: /auth/
+Disallow: /settings/
+Disallow: /profile/
+Disallow: /notifications/
+Disallow: /subscription/
+
+# Allow public pages
+Allow: /pricing
+Allow: /resume-templates/
+
+# Sitemap
+Sitemap: https://resumeai.com/sitemap.xml

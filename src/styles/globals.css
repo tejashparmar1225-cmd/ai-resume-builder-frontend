@@ -1,0 +1,313 @@
+/* Custom styles */
+@import "./theme.css";
+@import "./animations.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Inject your custom file straight into Tailwind's utilities layer here */
+@layer utilities {
+  @import "./styles/typography.css";
+}
+
+
+
+
+/* ==========================
+   ROOT DESIGN SYSTEM & SYSTEM TOKENS
+========================== */
+@layer base {
+  :root {
+    /* Sleek Tech Canvas */
+    --background: 240 10% 98%;
+    --foreground: 240 10% 4%;
+
+    /* Borders & Interaction states */
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 243 75% 59%;
+
+    /* Card Panels */
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 4%;
+    
+    /* Modern AI Accents (Electric Indigo) */
+    --primary: 243 75% 59%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Vibrant Secondary (Vibrant Purple for AI actions) */
+    --secondary: 270 76% 53%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Soft accents & states */
+    --accent: 250 100% 97%;
+    --accent-foreground: 243 75% 59%;
+
+    --muted: 240 5% 94%;
+    --muted-foreground: 240 4% 46%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* High-End Dark UI Mode (Midnight Slate) */
+    --background: 240 10% 4%;
+    --foreground: 0 0% 98%;
+
+    --border: 240 6% 14%;
+    --input: 240 6% 14%;
+    --ring: 245 90% 65%;
+
+    --card: 240 8% 7%;
+    --card-foreground: 0 0% 98%;
+
+    --primary: 245 90% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 271 91% 65%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 240 6% 12%;
+    --accent-foreground: 245 90% 65%;
+
+    --muted: 240 6% 12%;
+    --muted-foreground: 240 5% 65%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* ==========================
+   BASE RESET & TYPOGRAPHY
+========================== */
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/20 selection:text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight text-slate-900 dark:text-slate-50;
+  }
+
+  a {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  button {
+    @apply transition-all duration-200 ease-out active:scale-[0.98];
+  }
+
+  input, textarea, select {
+    @apply bg-background text-foreground outline-none transition-all duration-200;
+  }
+
+  input::placeholder, textarea::placeholder {
+    @apply text-muted-foreground/80;
+  }
+}
+
+/* ==========================
+   MODERN MINIMALIST SCROLLBAR
+========================== */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.25);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary) / 0.4);
+}
+
+/* ==========================
+   APP COMPONENT INTERFACES
+========================== */
+@layer components {
+  .container {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .page-wrapper {
+    @apply min-h-screen bg-background text-foreground;
+  }
+
+  .section-spacing {
+    @apply py-16 md:py-24;
+  }
+
+  /* Premium interactive styling cards */
+  .card-hover {
+    @apply transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:shadow-[0_12px_30px_-5px_rgba(0,0,0,0.08)] dark:hover:shadow-[0_12px_30px_-5px_rgba(0,0,0,0.3)] hover:-translate-y-1 hover:border-primary/30;
+  }
+
+  /* Upgraded Glassmorphism Layout Panels */
+  .glass-card {
+    @apply border bg-card/70 backdrop-blur-md shadow-sm dark:bg-card/50;
+  }
+
+  /* Custom global utility for modern glassmorphism elements */
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .dark .glass-panel {
+    background: rgba(15, 15, 22, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  /* Ultra Clean Form Fields */
+  .form-input {
+    @apply w-full rounded-lg border border-input bg-card px-3.5 py-2.5 text-sm shadow-sm transition-all duration-200 placeholder:text-muted-foreground/60 focus:border-primary focus:ring-4 focus:ring-primary/10 hover:border-muted-foreground/40;
+  }
+
+  .form-label {
+    @apply text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1.5 block;
+  }
+
+  .form-error {
+    @apply text-xs font-medium text-destructive mt-1.5 flex items-center gap-1;
+  }
+
+  .dashboard-grid {
+    @apply grid gap-6 sm:grid-cols-2 lg:grid-cols-4;
+  }
+
+  .admin-table-wrapper {
+    @apply rounded-xl border bg-card p-5 shadow-sm overflow-hidden;
+  }
+}
+
+/* ==========================
+   LIVE RESUME CANVAS WORKSPACE
+========================== */
+.resume-preview {
+  @apply mx-auto bg-white text-black shadow-[0_24px_60px_-15px_rgba(0,0,0,0.12)] transition-shadow duration-300;
+  width: 794px;
+  min-height: 1123px;
+}
+
+.resume-page {
+  @apply bg-white text-black p-12;
+}
+
+/* ==========================
+  PRINT / PDF EXPORT
+========================== */
+@media print {
+  body {
+    background: white;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .resume-preview {
+    width: 100%;
+    min-height: auto;
+    box-shadow: none;
+  }
+
+  .resume-page {
+    padding: 0;
+  }
+}
+
+.focus-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+}
+
+.skeleton {
+  @apply animate-pulse rounded-md bg-muted/80;
+}
+
+/* ==========================
+  Print PDF
+========================== */
+#resume-print-root {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+  }
+
+  body.printing-resume #root {
+    display: none !important;
+  }
+
+  body.printing-resume #resume-print-root {
+    display: block !important;
+  }
+
+  body.printing-resume .resume-print-document {
+    display: block !important;
+    width: 210mm !important;
+    min-height: 297mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+  }
+
+  body.printing-resume .resume-print-sheet-wrapper {
+    width: 210mm !important;
+    min-height: 297mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+    overflow: visible !important;
+  }
+
+  body.printing-resume .resume-print-sheet {
+    width: 210mm !important;
+    min-height: 297mm !important;
+    margin: 0 !important;
+    padding: 12mm !important;
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  body.printing-resume .no-print,
+  body.printing-resume .no-print * {
+    display: none !important;
+  }
+}
