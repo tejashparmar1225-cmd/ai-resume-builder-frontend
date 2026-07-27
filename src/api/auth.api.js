@@ -24,17 +24,14 @@ export const register = async (userData) => {
       userData
     );
 
-    console.log("REGISTER RESPONSE:", response.data);
+    //console.log("REGISTER RESPONSE:", response.data);
 
     return response.data;
   } catch (error) {
     console.log("FULL ERROR:", error);
     console.log("STATUS:", error.response?.status);
-    console.log(
-      "DATA:",
-      JSON.stringify(error.response?.data, null, 2)
-    );
-    console.log("REQUEST BODY:", userData);
+    //console.log("DATA:",JSON.stringify(error.response?.data, null, 2) );
+    //console.log("REQUEST BODY:", userData);
 
     throw error;
   }
