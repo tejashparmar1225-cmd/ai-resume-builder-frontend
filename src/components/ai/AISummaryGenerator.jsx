@@ -28,29 +28,57 @@ const AISummaryGenerator = ({ resumeData, onApply }) => {
       setLoading(true);
       setError("");
 
+      const normalizedSkills = (resumeData?.skills || [])
+        .map((skill) => {
+          if (typeof skill === "string") {
+            return skill;
+          }
+
+          return (skill?.name || skill?.title || skill?.skill || skill?.label || "");
+        }).filter(Boolean);
+
       const response = await generateSummary({
-        resumeData,
-        currentSummary: resumeData?.personalInfo?.summary || "",
+        resumeId: resumeData?._id || resumeData?.id,
+        resume: resumeData,
+        name: resumeData?.personalInfo?.fullName || "",
+        targetRole:
+          resumeData?.personalInfo?.jobTitle ||
+          resumeData?.targetRole ||
+          "",
+        skills: normalizedSkills,
+        experience: resumeData?.experience || [],
+        education: resumeData?.education || [],
+        projects: resumeData?.projects || [],
+        certifications: resumeData?.certifications || [],
+        currentSummary:
+          resumeData?.personalInfo?.summary || "",
       });
 
+    //console.log("===== FRONTEND SUMMARY RESPONSE =====");
+    //console.log(response);
+
       const generatedSummary =
+        response?.data ||
+        response?.output ||
         response?.summary ||
-        response?.data?.summary ||
-        response?.data?.data?.summary ||
-        response?.data?.result ||
-        response?.result ||
         "";
 
-      setSummary(
-        typeof generatedSummary === "string"
-          ? generatedSummary
-          : ""
-      );
+          //console.log("===== EXTRACTED SUMMARY ====="); 
+          //console.log(generatedSummary); 
+          //console.log("======================================");
+
+      if (!generatedSummary) {
+        throw new Error(
+          "AI generated a response, but no summary was returned."
+        );
+      }
+
+      setSummary( typeof generatedSummary === "string" ? generatedSummary.trim() : "" );
     } catch (err) {
       setError(
         err?.response?.data?.message ||
-          err?.message ||
-          "Unable to generate summary. Please try again."
+        err?.message ||
+        "Unable to generate summary. Please try again."
       );
     } finally {
       setLoading(false);

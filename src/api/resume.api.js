@@ -11,7 +11,7 @@ import api from "./axios";
  */
 export const createResume = async (resumeData) => {
 
-  console.log("CREATE RESUME API PAYLOAD:", resumeData);
+  //console.log("CREATE RESUME API PAYLOAD:", resumeData);
   
   const response = await api.post(
     "/resumes",

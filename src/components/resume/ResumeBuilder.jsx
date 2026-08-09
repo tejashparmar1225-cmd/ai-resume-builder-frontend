@@ -411,7 +411,7 @@ const ResumeBuilder = () => {
   };
 
   const handleATSCheck = () => {
-    console.log("ATS Metadata Diagnostics:", atsAnalysis);
+    console.log("ATS analysis:", atsAnalysis);
   };
 
   const handleAIOptimize = () => {
@@ -434,7 +434,7 @@ const ResumeBuilder = () => {
   };
 
   const handleVersionHistory = () => {
-    console.log("Timeline Version State Visualizer Invoked");
+    console.log("Version history opened");
   };
 
   return (

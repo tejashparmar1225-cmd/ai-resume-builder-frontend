@@ -16,7 +16,7 @@ const LOGIN_PATH = "/login";
 
 const api = axios.create({
   baseURL: API_URL,
-  timeout: 30000,
+  timeout: 300000,
 
   // If your backend uses cookies, set VITE_WITH_CREDENTIALS=true in .env
   withCredentials:

@@ -135,14 +135,14 @@ const ResumeBuilderPage = () => {
     const resume = getSingleResumeFromResponse(singleResumeData);
     if (!resume) return;
 
-    console.log("BUILDER PAGE LOADED RESUME:", {
+    /*console.log("BUILDER PAGE LOADED RESUME:", {
       id: resume._id || resume.id,
       title: resume.title,
       template: resume.template,
       templateId: resume.templateId,
       templateKey: resume.templateKey,
       templateConfig: resume.templateConfig,
-    });
+    });*/
 
     loadResume(resume);
     setCurrentResumeId(resume._id || resume.id || resumeId);
